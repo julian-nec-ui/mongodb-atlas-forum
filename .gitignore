@@ -16,9 +16,13 @@
 # next.js
 /.next/
 /out/
+/dist/
 
 # production
 /build
+
+/.vscode/
+.env.*
 
 # misc
 .DS_Store
