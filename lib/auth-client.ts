@@ -9,12 +9,12 @@ const getClientBaseURL = () => {
 
   // For Vercel deployments, use the production URL when available (most reliable)
   if (process.env.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL) {
-    return `https://${process.env.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL}`;
+    return `https://${process.env.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL}/`;
   }
 
   // Fallback to deployment URL (works for preview deployments)
   if (process.env.NEXT_PUBLIC_VERCEL_URL) {
-    return `https://${process.env.NEXT_PUBLIC_VERCEL_URL}`;
+    return `https://${process.env.NEXT_PUBLIC_VERCEL_URL}/`;
   }
 
   // Client-side fallback using current origin
@@ -23,7 +23,7 @@ const getClientBaseURL = () => {
   }
 
   // Development fallback
-  return "http://localhost:3000";
+  return "http://localhost:3000/";
 };
 
 export const authClient = createAuthClient({

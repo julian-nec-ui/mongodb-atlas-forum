@@ -17,7 +17,7 @@ export function AuthButton({ className }: AuthButtonProps) {
   };
 
   const handleLoginClick = () => {
-    router.push("/login");
+    router.push("/login/");
   };
 
   if (isPending) {

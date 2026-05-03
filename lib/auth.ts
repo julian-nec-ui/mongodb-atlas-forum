@@ -25,7 +25,7 @@ const getServerBaseURL = () => {
   }
 
   // Development fallback
-  return "http://localhost:3000";
+  return "http://localhost:3000/";
 };
 
 let authInstance: ReturnType<typeof betterAuth> | null = null;
